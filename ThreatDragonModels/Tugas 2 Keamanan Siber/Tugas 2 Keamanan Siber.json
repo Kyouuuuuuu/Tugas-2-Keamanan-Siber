@@ -1,7 +1,7 @@
 {
   "version": "2.6.2",
   "release_version": "",
-  "released_at": "",
+  "released_at": "2026-12-09",
   "summary": {
     "title": "Tugas 2 Keamanan Siber",
     "owner": "Kelompok Siber",
@@ -15,8 +15,8 @@
     "contributors": [],
     "diagrams": [
       {
-        "id": 1,
-        "title": "Diagram STRIDE baru",
+        "id": 2,
+        "title": "NusaMart Diagram",
         "diagramType": "STRIDE",
         "placeholder": "Deskripsi diagram STRIDE baru",
         "thumbnail": "./public/content/images/thumbnail.stride.jpg",
@@ -24,7 +24,7 @@
         "cells": []
       }
     ],
-    "diagramTop": 2,
+    "diagramTop": 3,
     "reviewer": "Dosen",
     "threatTop": 0
   }
